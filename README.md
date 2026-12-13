@@ -4,13 +4,18 @@
 
 **Portable scrapers, shipped as a manifest rather than an image, a package or source code.**
 
+<p align="center">
+  <a href="https://drksci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/by-drksci-dark.svg"><img src="https://drksci.com/badge/by-drksci.svg" alt="by drksci" height="20"></picture></a>
+  &nbsp;<a href="https://drksci.com/netscraper"><b>Read the write-up on drksci.com</b></a>
+</p>
+
 A Netscraper actor is one JSON file: an [XState v5](https://stately.ai/docs/xstate) machine for control flow,
 [A2UI v0.9](https://a2ui.org/) surfaces for what the page *is*, and JSONata routes for what comes out. The same file
 runs on Playwright, Puppeteer, a raw CDP socket, or compiled to WebAssembly (QuickJS) inside a browser tab. An agent in
 the Studio writes it by watching a real browsing session; tests keep it honest; refactoring it takes minutes and
 well under a dollar.
 
-Write-up and recorded session replay: **[drksci.com/labs-netscraper](https://drksci.com/labs-netscraper)**
+Write-up and recorded session replay: **[drksci.com/netscraper](https://drksci.com/netscraper)**
 
 ```
 manifest.a2flow.json
@@ -152,6 +157,12 @@ flows/           tiktok-profile.a2flow.json (+ build.ts, vision patches)
 A prototype from [d/rksci labs](https://drksci.com). Tested on one site, logged out, from one network. Expect sharp
 edges: the WASM host works but is slower than Node and untuned, and the Studio loses an in-flight agent run on hot
 reload.
+
+## Support
+
+Netscraper has been tried on one site, logged out. The goal is many more sites, with the Studio's agent still writing and refactoring actors for well under a dollar each. A beer covers a lot of refactors.
+
+<p><a href="https://ko-fi.com/Z6F22BJVPR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/shout-a-beer-dark.svg"><img src="https://drksci.com/badge/shout-a-beer.svg" alt="Shout a beer on Ko-fi" height="20"></picture></a></p>
 
 ## Licence
 
